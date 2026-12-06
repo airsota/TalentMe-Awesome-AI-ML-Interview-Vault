@@ -1,6 +1,6 @@
 # 📚 TalentMe AI/ML/LLM Interview Vault — Full Index
 
-> [🌐 Interactive version](https://talentme.airsota.com/resources/tech?utm_source=github&utm_medium=article&utm_campaign=tech-vault) · [🃏 1,898 flashcards](https://talentme.airsota.com/tools/flashcards?utm_source=github&utm_medium=article&utm_campaign=tech-vault) · [🎯 2,385-question bank](QUESTION-BANK.md) · [💬 1:1 mock interview](https://talentme.airsota.com/contact?utm_source=github&utm_medium=article&utm_campaign=tech-vault)
+> [🌐 Interactive version](https://talentme.airsota.com/resources/tech?utm_source=github&utm_medium=article&utm_campaign=tech-vault) · [⚡ AI Prep Workbench](https://talentme.airsota.com/dashboard?utm_source=github&utm_medium=article&utm_campaign=tech-vault) · [💻 105 ML Kernels](ML-KERNELS.md) · [📐 1,020 Theory Q&As](THEORY-DERIVATIONS.md) · [📊 586 DS Cases](DS-PLAYBOOKS.md) · [🎯 2,385+ Card Questions](QUESTION-BANK.md) · [💬 1:1 Mock Interview](https://talentme.airsota.com/contact?utm_source=github&utm_medium=article&utm_campaign=tech-vault)
 
 Every guide is bilingual (English + 中文). Pick a module or jump straight into a role track.
 

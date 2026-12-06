@@ -105,8 +105,16 @@ def article_url(category: str, slug: str) -> str:
     return f"{SITE}/resources/p/{category}/{slug}?{UTM}&utm_content={slug}"
 
 
-def flashcards_url(slug: str) -> str:
-    return f"{SITE}/tools/flashcards?{UTM}&utm_content={slug}-flashcards"
+def workbench_url(slug: str) -> str:
+    return f"{SITE}/dashboard?{UTM}&utm_content={slug}-workbench"
+
+
+def kernels_url(slug: str) -> str:
+    return f"{SITE}/tools/science-coding?{UTM}&utm_content={slug}-kernels"
+
+
+def theory_url(slug: str) -> str:
+    return f"{SITE}/tools/science-depth?{UTM}&utm_content={slug}-theory"
 
 
 def coaching_url(slug: str) -> str:
@@ -115,15 +123,16 @@ def coaching_url(slug: str) -> str:
 
 def top_cta(lang: str, category: str, slug: str) -> str:
     url = article_url(category, slug)
+    wb = workbench_url(slug)
     if lang == "zh":
         body = (
-            f"> 📖 **在 TalentMe 上以交互式导图、原子知识卡和 1,898 张闪卡阅读本指南** "
-            f"→ [打开交互版]({url})"
+            f"> 📖 **在 TalentMe 打开本指南交互导图、公式对照与 AI 备考工作台** "
+            f"→ [阅读交互版]({url}) · [打开 AI 工作台]({wb})"
         )
     else:
         body = (
-            "> 📖 **Read this guide with interactive mindmaps, atomic cards, and "
-            f"1,898 flashcards on TalentMe** → [Open the interactive version]({url})"
+            "> 📖 **Read this guide with interactive mindmaps, atomic cards & AI Prep Workbench** "
+            f"→ [Open Interactive Guide]({url}) · [Launch Workbench]({wb})"
         )
     return (
         "<!-- talentme:top:start -->\n"
@@ -133,20 +142,22 @@ def top_cta(lang: str, category: str, slug: str) -> str:
 
 
 def bottom_cta(lang: str, category: str, slug: str) -> str:
-    practice = flashcards_url(slug)
+    kernels = kernels_url(slug)
+    theory = theory_url(slug)
     coaching = coaching_url(slug)
     if lang == "zh":
         body = (
             "---\n\n"
-            f"🎯 **准备好检验自己了吗？** 用 [1,898 张免费闪卡]({practice}) 练习本题，"
-            f"或预约一场 [1v1 模拟面试]({coaching})。"
+            f"🎯 **继续靶向实战**：刷 [105 道 PyTorch/NumPy 手撕算子]({kernels}) · "
+            f"查 [1,020 道深挖推导题]({theory}) · "
+            f"约 [1v1 模拟面试]({coaching})。"
         )
     else:
         body = (
             "---\n\n"
-            f"🎯 **Ready to test yourself?** Practice this topic with "
-            f"[1,898 free flashcards]({practice}) or book a "
-            f"[1:1 mock interview]({coaching})."
+            f"🎯 **Practice & verify recall:** Run [105 PyTorch/NumPy Kernels]({kernels}) · "
+            f"drill [1,020 Theory Derivations]({theory}) · "
+            f"book a [1:1 Mock Interview]({coaching})."
         )
     return (
         "<!-- talentme:bottom:start -->\n"
@@ -347,9 +358,12 @@ def root_index(tree: Dict[str, Dict[str, List[dict]]]) -> str:
         "# 📚 TalentMe AI/ML/LLM Interview Vault — Full Index",
         "",
         f"> [🌐 Interactive version]({SITE}/resources/tech?{UTM}) · "
-        f"[🃏 1,898 flashcards]({SITE}/tools/flashcards?{UTM}) · "
-        f"[🎯 2,385-question bank](QUESTION-BANK.md) · "
-        f"[💬 1:1 mock interview]({SITE}/contact?{UTM})",
+        f"[⚡ AI Prep Workbench]({SITE}/dashboard?{UTM}) · "
+        f"[💻 105 ML Kernels](ML-KERNELS.md) · "
+        f"[📐 1,020 Theory Q&As](THEORY-DERIVATIONS.md) · "
+        f"[📊 586 DS Cases](DS-PLAYBOOKS.md) · "
+        f"[🎯 2,385+ Card Questions](QUESTION-BANK.md) · "
+        f"[💬 1:1 Mock Interview]({SITE}/contact?{UTM})",
         "",
         "Every guide is bilingual (English + 中文). Pick a module or jump straight "
         "into a role track.",

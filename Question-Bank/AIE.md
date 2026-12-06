@@ -1,7 +1,7 @@
 # 🚀 AIE Role Track · AI 系统工程师 — Interview Question Bank
 
 > Part of the [TalentMe Interview Question Bank](../QUESTION-BANK.md) · **25 cards · 125 questions**
-> [🃏 Practice all 1,898 flashcards](https://talentme.airsota.com/tools/flashcards?utm_source=github&utm_medium=question-bank&utm_campaign=vault) · [🧭 Open the interactive mindmap](https://talentme.airsota.com/resources/tech/roadmap/mindmap/AIE?utm_source=github&utm_medium=question-bank&utm_campaign=vault)
+> [⚡ AI Prep Workbench](https://talentme.airsota.com/dashboard?utm_source=github&utm_medium=question-bank&utm_campaign=vault) · [💻 105 ML Kernels](https://talentme.airsota.com/tools/science-coding?utm_source=github&utm_medium=question-bank&utm_campaign=vault) · [🧭 Open the interactive mindmap](https://talentme.airsota.com/resources/tech/roadmap/mindmap/AIE?utm_source=github&utm_medium=question-bank&utm_campaign=vault)
 
 English questions are shown inline; expand **中文题目** for the Chinese version. Each card links to the full answer, derivation, and code.
 

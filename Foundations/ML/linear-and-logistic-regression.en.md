@@ -17,7 +17,7 @@ interviewFollowups:
 ---
 
 <!-- talentme:top:start -->
-> 📖 **Read this guide with interactive mindmaps, atomic cards, and 1,898 flashcards on TalentMe** → [Open the interactive version](https://talentme.airsota.com/resources/p/ML/linear-and-logistic-regression?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=linear-and-logistic-regression)
+> 📖 **Read this guide with interactive mindmaps, atomic cards & AI Prep Workbench** → [Open Interactive Guide](https://talentme.airsota.com/resources/p/ML/linear-and-logistic-regression?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=linear-and-logistic-regression) · [Launch Workbench](https://talentme.airsota.com/dashboard?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=linear-and-logistic-regression-workbench)
 <!-- talentme:top:end -->
 
 # Linear & Logistic Regression: Mathematical Derivations, Log-Odds, MLE, VIF & Bias-Variance Full Guide
@@ -247,5 +247,5 @@ When sample size $n$ is smaller than feature count $d$, variance spikes dramatic
 <!-- talentme:bottom:start -->
 ---
 
-🎯 **Ready to test yourself?** Practice this topic with [1,898 free flashcards](https://talentme.airsota.com/tools/flashcards?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=linear-and-logistic-regression-flashcards) or book a [1:1 mock interview](https://talentme.airsota.com/contact?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=linear-and-logistic-regression-coaching).
+🎯 **Practice & verify recall:** Run [105 PyTorch/NumPy Kernels](https://talentme.airsota.com/tools/science-coding?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=linear-and-logistic-regression-kernels) · drill [1,020 Theory Derivations](https://talentme.airsota.com/tools/science-depth?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=linear-and-logistic-regression-theory) · book a [1:1 Mock Interview](https://talentme.airsota.com/contact?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=linear-and-logistic-regression-coaching).
 <!-- talentme:bottom:end -->

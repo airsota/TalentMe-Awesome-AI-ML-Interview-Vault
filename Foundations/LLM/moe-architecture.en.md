@@ -17,7 +17,7 @@ interviewFollowups:
 ---
 
 <!-- talentme:top:start -->
-> 📖 **Read this guide with interactive mindmaps, atomic cards, and 1,898 flashcards on TalentMe** → [Open the interactive version](https://talentme.airsota.com/resources/p/LLM/moe-architecture?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=moe-architecture)
+> 📖 **Read this guide with interactive mindmaps, atomic cards & AI Prep Workbench** → [Open Interactive Guide](https://talentme.airsota.com/resources/p/LLM/moe-architecture?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=moe-architecture) · [Launch Workbench](https://talentme.airsota.com/dashboard?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=moe-architecture-workbench)
 <!-- talentme:top:end -->
 
 # 🌐 Mixture-of-Experts (MoE) & DeepSeek MLA/MTP/mHC Architecture: Top-k Routing, Aux-Loss-Free, KAN vs MLP
@@ -184,5 +184,5 @@ if __name__ == "__main__":
 <!-- talentme:bottom:start -->
 ---
 
-🎯 **Ready to test yourself?** Practice this topic with [1,898 free flashcards](https://talentme.airsota.com/tools/flashcards?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=moe-architecture-flashcards) or book a [1:1 mock interview](https://talentme.airsota.com/contact?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=moe-architecture-coaching).
+🎯 **Practice & verify recall:** Run [105 PyTorch/NumPy Kernels](https://talentme.airsota.com/tools/science-coding?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=moe-architecture-kernels) · drill [1,020 Theory Derivations](https://talentme.airsota.com/tools/science-depth?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=moe-architecture-theory) · book a [1:1 Mock Interview](https://talentme.airsota.com/contact?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=moe-architecture-coaching).
 <!-- talentme:bottom:end -->

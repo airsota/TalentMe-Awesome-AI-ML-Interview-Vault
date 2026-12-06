@@ -17,7 +17,7 @@ interviewFollowups:
 ---
 
 <!-- talentme:top:start -->
-> 📖 **在 TalentMe 上以交互式导图、原子知识卡和 1,898 张闪卡阅读本指南** → [打开交互版](https://talentme.airsota.com/resources/p/DL/debugging-and-dl-comp?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=debugging-and-dl-comp)
+> 📖 **在 TalentMe 打开本指南交互导图、公式对照与 AI 备考工作台** → [阅读交互版](https://talentme.airsota.com/resources/p/DL/debugging-and-dl-comp?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=debugging-and-dl-comp) · [打开 AI 工作台](https://talentme.airsota.com/dashboard?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=debugging-and-dl-comp-workbench)
 <!-- talentme:top:end -->
 
 # 深度学习调试与竞赛工程全景：4 步调试框架、单 Batch 过拟合验证、数值梯度检查、20大常见工程Bug、Grad-CAM 可解释性与架构归纳偏置选型指南
@@ -211,5 +211,5 @@ class PureNumpyDLDebuggingEngine:
 <!-- talentme:bottom:start -->
 ---
 
-🎯 **准备好检验自己了吗？** 用 [1,898 张免费闪卡](https://talentme.airsota.com/tools/flashcards?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=debugging-and-dl-comp-flashcards) 练习本题，或预约一场 [1v1 模拟面试](https://talentme.airsota.com/contact?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=debugging-and-dl-comp-coaching)。
+🎯 **继续靶向实战**：刷 [105 道 PyTorch/NumPy 手撕算子](https://talentme.airsota.com/tools/science-coding?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=debugging-and-dl-comp-kernels) · 查 [1,020 道深挖推导题](https://talentme.airsota.com/tools/science-depth?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=debugging-and-dl-comp-theory) · 约 [1v1 模拟面试](https://talentme.airsota.com/contact?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=debugging-and-dl-comp-coaching)。
 <!-- talentme:bottom:end -->

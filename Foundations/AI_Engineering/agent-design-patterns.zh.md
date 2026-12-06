@@ -17,7 +17,7 @@ interviewFollowups:
 ---
 
 <!-- talentme:top:start -->
-> 📖 **在 TalentMe 上以交互式导图、原子知识卡和 1,898 张闪卡阅读本指南** → [打开交互版](https://talentme.airsota.com/resources/p/AI_Engineering/agent-design-patterns?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=agent-design-patterns)
+> 📖 **在 TalentMe 打开本指南交互导图、公式对照与 AI 备考工作台** → [阅读交互版](https://talentme.airsota.com/resources/p/AI_Engineering/agent-design-patterns?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=agent-design-patterns) · [打开 AI 工作台](https://talentme.airsota.com/dashboard?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=agent-design-patterns-workbench)
 <!-- talentme:top:end -->
 
 # 🌐 Agent 设计模式全景：ReAct 循环、Reflexion 自我反思、Plan-and-Execute 与 LangGraph 图工程
@@ -222,5 +222,5 @@ if __name__ == "__main__":
 <!-- talentme:bottom:start -->
 ---
 
-🎯 **准备好检验自己了吗？** 用 [1,898 张免费闪卡](https://talentme.airsota.com/tools/flashcards?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=agent-design-patterns-flashcards) 练习本题，或预约一场 [1v1 模拟面试](https://talentme.airsota.com/contact?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=agent-design-patterns-coaching)。
+🎯 **继续靶向实战**：刷 [105 道 PyTorch/NumPy 手撕算子](https://talentme.airsota.com/tools/science-coding?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=agent-design-patterns-kernels) · 查 [1,020 道深挖推导题](https://talentme.airsota.com/tools/science-depth?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=agent-design-patterns-theory) · 约 [1v1 模拟面试](https://talentme.airsota.com/contact?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=agent-design-patterns-coaching)。
 <!-- talentme:bottom:end -->

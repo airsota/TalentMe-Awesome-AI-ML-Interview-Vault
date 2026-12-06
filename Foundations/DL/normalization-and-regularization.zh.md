@@ -17,7 +17,7 @@ interviewFollowups:
 ---
 
 <!-- talentme:top:start -->
-> 📖 **在 TalentMe 上以交互式导图、原子知识卡和 1,898 张闪卡阅读本指南** → [打开交互版](https://talentme.airsota.com/resources/p/DL/normalization-and-regularization?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=normalization-and-regularization)
+> 📖 **在 TalentMe 打开本指南交互导图、公式对照与 AI 备考工作台** → [阅读交互版](https://talentme.airsota.com/resources/p/DL/normalization-and-regularization?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=normalization-and-regularization) · [打开 AI 工作台](https://talentme.airsota.com/dashboard?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=normalization-and-regularization-workbench)
 <!-- talentme:top:end -->
 
 # 归一化与正则化全景：BatchNorm、LayerNorm、RMSNorm、L0/L1/L2 权重衰减与 Inverted Dropout 极客指南
@@ -261,5 +261,5 @@ class PureNumpyNormEngine:
 <!-- talentme:bottom:start -->
 ---
 
-🎯 **准备好检验自己了吗？** 用 [1,898 张免费闪卡](https://talentme.airsota.com/tools/flashcards?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=normalization-and-regularization-flashcards) 练习本题，或预约一场 [1v1 模拟面试](https://talentme.airsota.com/contact?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=normalization-and-regularization-coaching)。
+🎯 **继续靶向实战**：刷 [105 道 PyTorch/NumPy 手撕算子](https://talentme.airsota.com/tools/science-coding?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=normalization-and-regularization-kernels) · 查 [1,020 道深挖推导题](https://talentme.airsota.com/tools/science-depth?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=normalization-and-regularization-theory) · 约 [1v1 模拟面试](https://talentme.airsota.com/contact?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=normalization-and-regularization-coaching)。
 <!-- talentme:bottom:end -->

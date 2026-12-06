@@ -17,7 +17,7 @@ interviewFollowups:
 ---
 
 <!-- talentme:top:start -->
-> 📖 **在 TalentMe 上以交互式导图、原子知识卡和 1,898 张闪卡阅读本指南** → [打开交互版](https://talentme.airsota.com/resources/p/Math/statistics-and-hypothesis-testing?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=statistics-and-hypothesis-testing)
+> 📖 **在 TalentMe 打开本指南交互导图、公式对照与 AI 备考工作台** → [阅读交互版](https://talentme.airsota.com/resources/p/Math/statistics-and-hypothesis-testing?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=statistics-and-hypothesis-testing) · [打开 AI 工作台](https://talentme.airsota.com/dashboard?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=statistics-and-hypothesis-testing-workbench)
 <!-- talentme:top:end -->
 
 # 🌐 统计推断与假设检验：分布族、极大似然、中心极限定理、p-value、置信区间与功效分析全景
@@ -348,5 +348,5 @@ if __name__ == "__main__":
 <!-- talentme:bottom:start -->
 ---
 
-🎯 **准备好检验自己了吗？** 用 [1,898 张免费闪卡](https://talentme.airsota.com/tools/flashcards?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=statistics-and-hypothesis-testing-flashcards) 练习本题，或预约一场 [1v1 模拟面试](https://talentme.airsota.com/contact?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=statistics-and-hypothesis-testing-coaching)。
+🎯 **继续靶向实战**：刷 [105 道 PyTorch/NumPy 手撕算子](https://talentme.airsota.com/tools/science-coding?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=statistics-and-hypothesis-testing-kernels) · 查 [1,020 道深挖推导题](https://talentme.airsota.com/tools/science-depth?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=statistics-and-hypothesis-testing-theory) · 约 [1v1 模拟面试](https://talentme.airsota.com/contact?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=statistics-and-hypothesis-testing-coaching)。
 <!-- talentme:bottom:end -->

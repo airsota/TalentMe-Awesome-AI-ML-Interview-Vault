@@ -2,7 +2,7 @@
 
 **477 knowledge cards · 2,385 interviewer questions** across 13 modules — English + 中文.
 
-> [🧭 Interactive mindmaps](https://talentme.airsota.com/resources/tech/roadmap?utm_source=github&utm_medium=question-bank&utm_campaign=vault) · [🃏 1,898 flashcards](https://talentme.airsota.com/tools/flashcards?utm_source=github&utm_medium=question-bank&utm_campaign=vault) · [🎯 1:1 mock interview](https://talentme.airsota.com/contact?utm_source=github&utm_medium=question-bank&utm_campaign=vault)
+> [🧭 Interactive mindmaps](https://talentme.airsota.com/resources/tech/roadmap?utm_source=github&utm_medium=question-bank&utm_campaign=vault) · [⚡ AI Prep Workbench](https://talentme.airsota.com/dashboard?utm_source=github&utm_medium=question-bank&utm_campaign=vault) · [💻 105 ML Kernels](https://talentme.airsota.com/tools/science-coding?utm_source=github&utm_medium=question-bank&utm_campaign=vault) · [📐 1,020 Theory Q&As](https://talentme.airsota.com/tools/science-depth?utm_source=github&utm_medium=question-bank&utm_campaign=vault) · [🎯 1:1 mock interview](https://talentme.airsota.com/contact?utm_source=github&utm_medium=question-bank&utm_campaign=vault)
 
 Each card below has **5 real interviewer follow-ups**. The questions are here; the full answers, derivations, and Pure Python code are on the linked card pages.
 

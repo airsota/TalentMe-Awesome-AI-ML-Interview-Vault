@@ -4,68 +4,69 @@
 
 # 🧠 AI / ML / LLM Interview Vault
 
-**77 bilingual deep dives · 477 atomic knowledge cards · 1,898 free flashcards**
+**77 bilingual deep dives · 105 runnable ML kernels · 1,020 theory derivations · 586 DS case playbooks · 477 atomic cards · 146 company hubs**
 
-From SVD to vLLM: the math, the systems, and the interview answers — in one repository.
+From SVD & Log-Sum-Exp stability to PagedAttention & Multi-Agent RL — the math, the systems, the code, and the real interviewer follow-ups in one open repository.
 
 <p align="center">
-  <a href="https://talentme.airsota.com/tools/flashcards?utm_source=github&utm_medium=readme&utm_campaign=vault"><img src="https://img.shields.io/badge/Practice%201%2C898%20Flashcards%20%E2%86%92-7C3AED?style=for-the-badge&logo=lightning&logoColor=white" alt="Practice 1,898 flashcards on TalentMe"></a>
-  <a href="https://talentme.airsota.com/resources/tech/roadmap?utm_source=github&utm_medium=readme&utm_campaign=vault"><img src="https://img.shields.io/badge/Explore%20Interactive%20Mindmaps-0E7C66?style=for-the-badge&logo=diagram-project&logoColor=white" alt="Explore interactive mindmaps on TalentMe"></a>
+  <a href="https://talentme.airsota.com/dashboard?utm_source=github&utm_medium=readme&utm_campaign=vault"><img src="https://img.shields.io/badge/Launch%20AI%20Prep%20Workbench%20%E2%86%92-7C3AED?style=for-the-badge&logo=lightning&logoColor=white" alt="Launch AI Prep Workbench on TalentMe"></a>
+  <a href="https://talentme.airsota.com/tools/science-coding?utm_source=github&utm_medium=readme&utm_campaign=vault"><img src="https://img.shields.io/badge/Run%20105%20ML%20Kernels-0E7C66?style=for-the-badge&logo=python&logoColor=white" alt="Practice 105 PyTorch/NumPy ML kernels"></a>
   <a href="https://talentme.airsota.com/contact?utm_source=github&utm_medium=readme&utm_campaign=vault"><img src="https://img.shields.io/badge/Book%20a%201%3A1%20Mock%20Interview-1F2937?style=for-the-badge&logo=googlecalendar&logoColor=white" alt="Book a 1:1 mock interview"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/airsota/TalentMe-Awesome-AI-ML-Interview-Vault/stargazers"><img src="https://img.shields.io/github/stars/airsota/TalentMe-Awesome-AI-ML-Interview-Vault?style=social" alt="GitHub stars"></a>
   <a href="https://github.com/airsota/TalentMe-Awesome-AI-ML-Interview-Vault/commits/main"><img src="https://img.shields.io/github/last-commit/airsota/TalentMe-Awesome-AI-ML-Interview-Vault?label=updated&color=blue" alt="Last commit"></a>
-  <img src="https://img.shields.io/badge/Guides-77%20Bilingual-8b5cf6?style=flat-square" alt="77 bilingual guides">
-  <img src="https://img.shields.io/badge/Cards-477%20Atomic-3b82f6?style=flat-square" alt="477 atomic cards">
-  <img src="https://img.shields.io/badge/Flashcards-1%2C898%20Free-ec4899?style=flat-square" alt="1,898 free flashcards">
+  <img src="https://img.shields.io/badge/Deep%20Dives-77%20Bilingual-8b5cf6?style=flat-square" alt="77 bilingual guides">
+  <img src="https://img.shields.io/badge/ML%20Kernels-105%20NumPy%2FPyTorch-10b981?style=flat-square" alt="105 ML kernels">
+  <img src="https://img.shields.io/badge/Theory%20Q%26As-1%2C020%20Derivations-3b82f6?style=flat-square" alt="1,020 theory Q&As">
+  <img src="https://img.shields.io/badge/DS%20Cases-586%20Playbooks-ec4899?style=flat-square" alt="586 DS cases">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10b981?style=flat-square" alt="MIT License"></a>
 </p>
 
 <p align="center">
-  <sub>Every guide is bilingual (English + 中文). ⭐ Star the repo to support the work — it helps more engineers find it.</sub>
+  <sub>Every core guide is bilingual (English + 中文). ⭐ Star the repo if it helps your prep — it helps more engineers discover it.</sub>
 </p>
 
 </div>
 
 ---
 
-## 🚀 New here? Start with one of these
+## 🚀 New here? Pick your fast track
 
-| I want to… | Start here |
-|---|---|
-| **Prepare for an MLE interview** | [MLE Role Track →](Interviews/MLE/) |
-| **Prepare for an AI systems (AIE) interview** | [AIE Role Track →](Interviews/AIE/) |
-| **Prepare for a research scientist (RS) interview** | [RS Role Track →](Interviews/RS/) |
-| **Prepare for a data scientist (DS) interview** | [DS Role Track →](Interviews/DS/) |
-| **Master LLM internals** | [Transformer Architecture](Foundations/LLM/transformer-architecture.en.md) → [KV Cache & PagedAttention](Foundations/AI_Infra/kv-cache-and-paged-attention.en.md) → [MoE](Foundations/LLM/moe-architecture.en.md) |
-| **Learn RLHF / DPO / GRPO** | [Preference Alignment](Foundations/LLM/alignment-and-rlhf-dpo.en.md) |
-| **Build production RAG** | [RAG Systems](Foundations/AI_Engineering/naive-and-advanced-rag.en.md) → [Vector DBs & HNSW](Foundations/AI_Engineering/vector-databases-and-hnsw.en.md) → [LLM-as-a-Judge](Foundations/AI_Engineering/llm-as-a-judge.en.md) |
-| **Build agents** | [Agent Design Patterns](Foundations/AI_Engineering/agent-design-patterns.en.md) → [Tool Use](Foundations/AI_Engineering/tool-use-and-function-calling.en.md) |
-| **Learn distributed training & inference** | [Distributed Parallelism](Foundations/AI_Infra/distributed-parallelism.en.md) → [Speculative Decoding](Foundations/AI_Infra/speculative-decoding.en.md) |
-| **Design industrial AI systems** | [System Design Modules →](Foundations/System_Design/) |
-| **Browse all 2,385 interviewer questions** | [Question Bank →](QUESTION-BANK.md) |
-| **See the full map** | [Full Index](INDEX.md) |
+| I want to… | Start here | Interactive tool |
+|---|---|---|
+| **Diagnose weak spots with AI Copilot** | [AI Prep Workbench Overview](https://talentme.airsota.com/dashboard?utm_source=github&utm_medium=readme&utm_campaign=vault) | [Open Workbench →](https://talentme.airsota.com/dashboard?utm_source=github&utm_medium=readme&utm_campaign=vault) |
+| **Hand-code Attention, RoPE, AdamW, LoRA** | [105 PyTorch/NumPy ML Kernels](ML-KERNELS.md) | [Run Kernels Online →](https://talentme.airsota.com/tools/science-coding?utm_source=github&utm_medium=readme&utm_campaign=vault) |
+| **Drill high-frequency theory & math follow-ups** | [1,020 Theory & Math Derivations](THEORY-DERIVATIONS.md) | [Browse Theory Q&A →](https://talentme.airsota.com/tools/science-depth?utm_source=github&utm_medium=readme&utm_campaign=vault) |
+| **Master A/B testing & metric-drop DS cases** | [586 DS Playbooks & Company Cases](DS-PLAYBOOKS.md) | [Practice DS Coach →](https://talentme.airsota.com/tools/ds-coach?utm_source=github&utm_medium=readme&utm_campaign=vault) |
+| **Study target companies & production architectures** | [146 Company Hubs & AI Systems](SYSTEMS-AND-COMPANIES.md) | [Explore System Registry →](https://talentme.airsota.com/resources/registry?utm_source=github&utm_medium=readme&utm_campaign=vault) |
+| **Prepare by role (MLE / AIE / RS / DS)** | [MLE](Interviews/MLE/) · [AIE](Interviews/AIE/) · [RS](Interviews/RS/) · [DS](Interviews/DS/) | [Role Compass →](https://talentme.airsota.com/tools/compass?utm_source=github&utm_medium=readme&utm_campaign=vault) |
+| **Browse 2,385 card follow-up questions** | [477-Card Question Bank](QUESTION-BANK.md) | [Interactive Mindmaps →](https://talentme.airsota.com/resources/tech/roadmap?utm_source=github&utm_medium=readme&utm_campaign=vault) |
+| **See the full repository index** | [Full Vault Index](INDEX.md) | — |
 
 ```mermaid
-flowchart TD
-    A[New visitor] --> B{Your goal}
-    B -->|Interview prep| C[Pick a role track: MLE / AIE / RS / DS]
-    B -->|Master fundamentals| D[Math → ML → DL → LLM → RL / Multimodal]
-    B -->|Build production systems| E[RAG → Agents → AI Infra → System Design]
-    C --> F[Read the deep dive]
-    D --> F
-    E --> F
-    F --> G[Practice with 1,898 flashcards]
-    G --> H[Book a 1:1 mock interview]
+flowchart LR
+    A["1. Diagnose in Workbench (/dashboard)"] --> B["2. Read Deep Dives & Mindmaps (This Vault)"]
+    B --> C["3. Code 105 ML Kernels & Drill 1,020 Q&As"]
+    C --> D["4. Stress-Test in 1:1 Mock Interview (/contact)"]
 ```
 
 ---
 
-## 📚 The full map
+## 📚 Complete Curriculum Map
 
-### Foundations — 60 guides across 9 modules
+### 1. Interactive Practice Tracks (Synced Live from TalentMe)
+
+| Track | Volume | Format | Repo Catalog | Live Practice |
+|---|:--:|---|---|---|
+| 💻 **PyTorch / NumPy ML Kernels** | **105** | Signatures, formulas, assertions, complexity | [ML-KERNELS.md](ML-KERNELS.md) | [science-coding →](https://talentme.airsota.com/tools/science-coding?utm_source=github&utm_medium=readme&utm_campaign=vault) |
+| 📐 **Theory & Math Derivations** | **1,020** | Structured proofs, assumptions & follow-ups | [THEORY-DERIVATIONS.md](THEORY-DERIVATIONS.md) | [science-depth →](https://talentme.airsota.com/tools/science-depth?utm_source=github&utm_medium=readme&utm_campaign=vault) |
+| 📊 **DS Cases & A/B Experimentation** | **586** | `208` playbooks + `378` company cases | [DS-PLAYBOOKS.md](DS-PLAYBOOKS.md) | [ds-coach →](https://talentme.airsota.com/tools/ds-coach?utm_source=github&utm_medium=readme&utm_campaign=vault) |
+| 🏢 **Company Hubs & AI System Designs** | **226** | `146` company hubs, `16` roles, `64` architecture specs | [SYSTEMS-AND-COMPANIES.md](SYSTEMS-AND-COMPANIES.md) | [registry →](https://talentme.airsota.com/resources/registry?utm_source=github&utm_medium=readme&utm_campaign=vault) |
+| 🎯 **Atomic Card Question Bank** | **2,385** | `477` cards × 5 interviewer follow-ups | [QUESTION-BANK.md](QUESTION-BANK.md) | [roadmap →](https://talentme.airsota.com/resources/tech/roadmap?utm_source=github&utm_medium=readme&utm_campaign=vault) |
+
+### 2. Foundations — 60 bilingual deep-dive guides across 9 modules
 
 | Module | Guides | Cards | What it covers | Index |
 |---|:--:|:--:|---|---|
@@ -79,7 +80,7 @@ flowchart TD
 | 🤖 **AI Engineering** | 6 | 65 | RAG, vector DBs, agents, tool calling, prompt guardrails, LLM-as-a-judge | [Open](Foundations/AI_Engineering/README.md) |
 | 🏗️ **System Design** | 6 | 43 | Recommendation, search/ads, risk control, LLM/RAG/agent systems, multimodal systems | [Open](Foundations/System_Design/README.md) |
 
-### Interviews — 17 guides across 4 role tracks
+### 3. Interviews — 17 role-specific guides across 4 tracks
 
 | Role track | Guides | Cards | Focus | Index |
 |---|:--:|:--:|---|---|
@@ -90,216 +91,80 @@ flowchart TD
 
 ---
 
-## 🎯 Why this vault
+## 🛠️ Pure Python / NumPy — No Pseudocode
 
-Most "AI interview" repositories are link lists or bullet-point summaries. This one is built like a technical book:
-
-| This vault | Typical interview lists |
-|---|---|
-| **77 bilingual deep dives** with closed-form derivations, not hand-waving | Bullet summaries with no math |
-| **477 atomic knowledge cards**, each with 5 interviewer follow-ups | Repeated generic questions |
-| **Pure Python / NumPy operators** you can run and modify | Pseudocode that never compiles |
-| **9 foundation modules + 4 role tracks** — learn bottom-up or top-down | One flat, unranked list |
-| **1,898 free flashcards** for active recall on the live site | Static PDFs |
-| **Synced from a continuously updated platform** | Stale after the first publish |
-
-**This vault IS:**
-- A rigorous reference for ML / DL / LLM / RAG / agents / AI infrastructure.
-- An interview companion with role-specific tracks and high-frequency follow-ups.
-- Bilingual: every guide ships as `.en.md` and `.zh.md`.
-
-**This vault is NOT:**
-- A beginner Python or PyTorch tutorial.
-- A news feed or paper digest (that lives on the website).
-- A replacement for hands-on practice — read it next to a real project.
-
----
-
-## 🔥 Active recall: 477 cards, 1,898 flashcards
-
-Every deep dive ends with **five interviewer follow-ups** — the questions that actually decide the interview, not the definitions. For example, the preference-alignment guide ends with:
-
-> *Derive how DPO eliminates the explicit reward model and the partition function Z(x) via closed-form substitution.*
-
-> *Compare the PPO four-model setup with DeepSeek-R1's critic-free GRPO. How does GRPO halve VRAM?*
-
-Reading builds recognition. Answering builds recall. The same knowledge is available as a **3-layer progressive flashcard drill** on TalentMe:
-
-**[🃏 Practice all 1,898 flashcards free →](https://talentme.airsota.com/tools/flashcards?utm_source=github&utm_medium=readme&utm_campaign=vault&utm_content=flashcards-cta)**
-**[🎯 Browse the full 2,385-question bank by module →](QUESTION-BANK.md)**
-
-- Layer 1: problem framing and the one-line answer
-- Layer 2: formula, derivation, and mechanism
-- Layer 3: industrial code, edge cases, and interviewer follow-ups
-
-No sign-up required. **1,898 questions**, including 69 hand-written PyTorch/NumPy operators and 973 coding problems.
-
----
-
-## 🛠️ Pure Python, zero heavy dependencies
-
-The core algorithms ship as self-contained Python / NumPy implementations, not pseudocode:
+Core operators in [`ML-KERNELS.md`](ML-KERNELS.md) ship with runnable numerical stability assertions:
 
 ```python
-# Determinantal Point Processes (DPP) greedy selection — RecSys diversity
+# Numerically Stable Log-Sum-Exp & Softmax Pattern (Part A)
 import numpy as np
 
-def dpp_greedy(quality: np.ndarray, similarity: np.ndarray, k: int = 3) -> list[int]:
-    L = np.outer(quality, quality) * similarity
-    selected: list[int] = []
-    for _ in range(k):
-        best_gain, best_idx = -1.0, -1
-        for candidate in range(len(quality)):
-            if candidate in selected:
-                continue
-            sub = L[np.ix_(selected + [candidate], selected + [candidate])]
-            gain = np.linalg.det(sub)
-            if gain > best_gain:
-                best_gain, best_idx = gain, candidate
-        if best_idx == -1 or best_gain <= 0:
-            break
-        selected.append(best_idx)
-    return selected
+def softmax(x: np.ndarray, axis: int = -1) -> np.ndarray:
+    x_max = np.max(x, axis=axis, keepdims=True)
+    exp_shifted = np.exp(x - x_max)
+    return exp_shifted / np.sum(exp_shifted, axis=axis, keepdims=True)
 ```
 
-You will find the same style across LoRA/QLoRA VRAM calculus, PPO clipped loss, DPO implicit-reward substitution, GRPO, FlashAttention online softmax, PagedAttention, CUPED variance reduction, and more.
+Full interactive runner and gradient/overflow checklists cover **105 implementations**: AdamW decoupled weight decay, Causal Masked Attention, RoPE Rotary Embeddings, FlashAttention online tiling, LoRA/QLoRA, PPO clipped surrogate, DPO loss, GRPO group baseline, Huber/Smooth L1, and CUPED variance reduction.
 
 ---
 
-## 🧠 Use it as a local second brain (Obsidian)
+## 🎯 Why Engineers Use This + TalentMe Workbench
 
-Every document is native Markdown with standard YAML frontmatter, KaTeX math, and Mermaid diagrams:
+| This Repository (GitHub) | Typical "Awesome-AI" Lists |
+|---|---|
+| **105 runnable ML kernels** with stability checklists & test assertions | Unmaintained pseudocode snippets |
+| **1,020 theory derivations + 586 DS cases + 146 company hubs** | Recycled generic question lists |
+| **77 bilingual (EN + 中文) deep dives** synced automatically from source | Stale links after initial commit |
+| **Paired with TalentMe Workbench (`/dashboard`)** for AI Copilot gap-tracking | Zero progress tracking or feedback |
+
+---
+
+## 🧠 Use It as a Local Obsidian Second Brain & MCP Bridge
+
+Every document uses standard Markdown, YAML frontmatter, KaTeX math, and Mermaid diagrams:
 
 1. `git clone https://github.com/airsota/TalentMe-Awesome-AI-ML-Interview-Vault.git`
 2. Open **Obsidian** → **Open folder as vault** → select the cloned folder.
-3. Press `Ctrl/Cmd + G` to open the knowledge graph.
-
-The same vault works with Logseq, Foam, and any Markdown editor.
+3. Connect [TalentMe MCP](https://github.com/airsota/talentme-mcp) so Claude Code / Cursor can run mock interviews against your weak topics and sync gaps directly to your Workbench.
 
 ---
 
-## ⚡ Supercharge it with the TalentMe MCP server
+## 📂 Repository Layout
 
-This repository is not just static text. Connect it to the [TalentMe MCP server](https://github.com/airsota/talentme-mcp) and your AI assistant (Claude Code, Cursor, Windsurf) can read your local vault, query the cloud knowledge base, run mock interviews, and log weak spots back into your notes.
-
-```mermaid
-graph LR
-    V[📁 This vault] <--> MCP[⚡ TalentMe MCP]
-    MCP <--> C[☁️ TalentMe Cloud]
-    MCP <--> IDE[💻 Claude Code / Cursor]
-    IDE <--> V
-```
-
-```bash
-pip install -e /path/to/talentme-mcp
-talentme start --init-memory /path/to/this/vault
-```
-
-Then ask your assistant to *"mock interview me on DPO and log the gaps"*. The MCP server is open source: [github.com/airsota/talentme-mcp](https://github.com/airsota/talentme-mcp).
-
----
-
-## ❓ FAQ
-
-### What is this repository?
-A bilingual AI/ML/LLM knowledge vault for interview preparation: 77 deep dives, 477 atomic cards, 2,385 interviewer questions, and role tracks for MLE, AIE, RS, and DS. It mirrors the technical content of [TalentMe](https://talentme.airsota.com/resources/tech?utm_source=github&utm_medium=readme&utm_campaign=vault).
-
-### Is it free?
-Yes. The repository is MIT-licensed and the flashcards on the website are free without sign-up.
-
-### How is this different from other AI interview repositories?
-Three things: rigorous derivations (not bullet summaries), a role-driven structure, and 1,898 active-recall flashcards that pair with every guide. Every guide also ends with five real interviewer follow-ups.
-
-### Which roles does it cover?
-MLE (recommendation, search/ads, feature stores), AIE (production RAG, agents, fine-tuning, serving), RS (paper deconstruction, alignment math, scaling laws), and DS (causal inference, A/B testing, uplift).
-
-### Is the content bilingual?
-Yes. Every article exists as both `*.en.md` and `*.zh.md`, with matching structure and formulas.
-
-### How do I use it for interview prep?
-Pick a role track, read the core guides, then practice with [1,898 flashcards](https://talentme.airsota.com/tools/flashcards?utm_source=github&utm_medium=readme&utm_campaign=vault). Finish with a [1:1 mock interview](https://talentme.airsota.com/contact?utm_source=github&utm_medium=readme&utm_campaign=vault) to stress-test your explanations under time pressure.
-
-### Can I use it with Obsidian or an AI assistant?
-Yes — it is a native Obsidian vault, and the [TalentMe MCP server](https://github.com/airsota/talentme-mcp) lets Claude Code / Cursor run mock interviews against it.
-
-### How often is it updated?
-The repository is synced from the live TalentMe Tech Vault via [`scripts/sync_vault.py`](scripts/sync_vault.py). See the `updated` badge at the top for the latest commit.
-
-### Can I contribute?
-Yes. Open an issue or PR for corrections, new derivations, or additional interview questions. See [Contributing](#-contributing).
-
-### Can I use the content commercially?
-The repository is MIT-licensed. Attribution is appreciated but not required. For bulk commercial use, please contact us first.
-
----
-
-## 📂 Repository structure
-
-```
+```text
 .
-├── Foundations/                 # 60 guides · 9 modules
-│   ├── Math/
-│   ├── ML/
-│   ├── DL/
-│   ├── LLM/
-│   ├── RL/
-│   ├── Multimodal/
-│   ├── AI_Infra/
-│   ├── AI_Engineering/
-│   └── System_Design/
-├── Interviews/                  # 17 guides · 4 role tracks
-│   ├── MLE/
-│   ├── AIE/
-│   ├── RS/
-│   └── DS/
-├── QUESTION-BANK.md             # 2,385 interviewer questions · 13 modules
-├── Question-Bank/               # Per-module question banks
-├── INDEX.md                     # Auto-generated full index
-├── scripts/sync_vault.py        # Website → repo sync + CTA injection
-├── scripts/generate_question_bank.py
-└── assets/
+├── Foundations/                 # 60 bilingual deep-dive guides (9 modules)
+├── Interviews/                  # 17 bilingual role guides (MLE, AIE, RS, DS)
+├── ML-KERNELS.md + ML-Kernels/  # 105 PyTorch/NumPy coding problems + formulas
+├── THEORY-DERIVATIONS.md + ...  # 1,020 theory & math Q&As across 12 modules
+├── DS-PLAYBOOKS.md + ...        # 208 DS handbooks + 378 company DS cases
+├── SYSTEMS-AND-COMPANIES.md     # 146 company hubs, 16 roles, 64 AI architectures
+├── QUESTION-BANK.md + ...       # 477 atomic cards · 2,385 interviewer follow-ups
+├── INDEX.md                     # Auto-generated full vault index
+└── scripts/
+    ├── sync_vault.py            # Sync 77 guides + inject Workbench/Kernel CTAs
+    ├── generate_question_bank.py# Generate 2,385-question card bank
+    ├── sync_curriculum_tracks.py# Generate Kernels, Theory, DS, Systems & Companies
+    └── sync_all.sh              # One-command full refresh + check
 ```
 
-Each module has its own `README.md` index with English and Chinese links.
-
 ---
 
-## ⭐ Star & Watch
+## ⭐ Star, Watch & Links
 
-If this vault saves you time:
+If this vault accelerates your interview prep, **⭐ Star the repo** or click **Watch → Releases**.
 
-- **Star the repo** — it helps other engineers find it.
-- **Watch → Releases only** — get notified when new guides land.
-- **Share a chapter** with someone preparing for an AI interview.
-
----
-
-## 🤝 Contributing
-
-1. Fork the repository.
-2. Create a branch: `git checkout -b feature/add-grpo-derivation`.
-3. Add your change and keep the bilingual parity (`.en.md` + `.zh.md`).
-4. Open a pull request.
-
-Errata, clearer derivations, and new interviewer follow-ups are especially welcome.
-
----
-
-## 🔗 Links
-
-- **Interactive vault**: [talentme.airsota.com/resources/tech](https://talentme.airsota.com/resources/tech?utm_source=github&utm_medium=readme&utm_campaign=vault)
-- **1,898 flashcards**: [talentme.airsota.com/tools/flashcards](https://talentme.airsota.com/tools/flashcards?utm_source=github&utm_medium=readme&utm_campaign=vault)
-- **973 coding problems**: [talentme.airsota.com/tools/neetcode](https://talentme.airsota.com/tools/neetcode?utm_source=github&utm_medium=readme&utm_campaign=vault)
-- **1:1 mock interviews**: [talentme.airsota.com/contact](https://talentme.airsota.com/contact?utm_source=github&utm_medium=readme&utm_campaign=vault)
-- **MCP server**: [github.com/airsota/talentme-mcp](https://github.com/airsota/talentme-mcp)
-- **Daily AI news**: [github.com/airsota/TalentMe-AI-Daily](https://github.com/airsota/TalentMe-AI-Daily)
+- **Unified AI Prep Workbench**: [talentme.airsota.com/dashboard](https://talentme.airsota.com/dashboard?utm_source=github&utm_medium=readme&utm_campaign=vault)
+- **Role Compass**: [talentme.airsota.com/tools/compass](https://talentme.airsota.com/tools/compass?utm_source=github&utm_medium=readme&utm_campaign=vault)
+- **105 ML Kernels**: [talentme.airsota.com/tools/science-coding](https://talentme.airsota.com/tools/science-coding?utm_source=github&utm_medium=readme&utm_campaign=vault)
+- **1,020 Theory & Math Q&As**: [talentme.airsota.com/tools/science-depth](https://talentme.airsota.com/tools/science-depth?utm_source=github&utm_medium=readme&utm_campaign=vault)
+- **586 DS Coach Cases**: [talentme.airsota.com/tools/ds-coach](https://talentme.airsota.com/tools/ds-coach?utm_source=github&utm_medium=readme&utm_campaign=vault)
+- **1:1 Mock Interviews**: [talentme.airsota.com/contact](https://talentme.airsota.com/contact?utm_source=github&utm_medium=readme&utm_campaign=vault)
+- **Daily AI News & Papers**: [github.com/airsota/TalentMe-AI-Daily](https://github.com/airsota/TalentMe-AI-Daily)
 
 ---
 
 ## 📄 License
 
 [MIT](LICENSE) © TalentMe AI Team
-
-<div align="center">
-  <sub>Built with ❤️ by the TalentMe AI Team · Synced from <a href="https://talentme.airsota.com">talentme.airsota.com</a></sub>
-</div>

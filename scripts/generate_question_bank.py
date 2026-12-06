@@ -227,8 +227,16 @@ def card_url(module: str, card_id: str) -> str:
     )
 
 
-def flashcards_url() -> str:
-    return f"{SITE}/tools/flashcards?{UTM}"
+def workbench_url() -> str:
+    return f"{SITE}/dashboard?{UTM}"
+
+
+def theory_url() -> str:
+    return f"{SITE}/tools/science-depth?{UTM}"
+
+
+def kernels_url() -> str:
+    return f"{SITE}/tools/science-coding?{UTM}"
 
 
 def mindmap_url(module: str) -> str:
@@ -273,7 +281,8 @@ def render_module(module: str, cards: List[dict]) -> str:
         "",
         f"> Part of the [TalentMe Interview Question Bank](../QUESTION-BANK.md) · "
         f"**{len(cards)} cards · {len(cards) * 5} questions**",
-        f"> [🃏 Practice all 1,898 flashcards]({flashcards_url()}) · "
+        f"> [⚡ AI Prep Workbench]({workbench_url()}) · "
+        f"[💻 105 ML Kernels]({kernels_url()}) · "
         f"[🧭 Open the interactive mindmap]({mindmap_url(module)})",
         "",
         "English questions are shown inline; expand **中文题目** for the Chinese "
@@ -296,7 +305,9 @@ def render_root(by_module: Dict[str, List[dict]]) -> str:
         "across 13 modules — English + 中文.",
         "",
         f"> [🧭 Interactive mindmaps]({SITE}/resources/tech/roadmap?{UTM}) · "
-        f"[🃏 1,898 flashcards]({flashcards_url()}) · "
+        f"[⚡ AI Prep Workbench]({workbench_url()}) · "
+        f"[💻 105 ML Kernels]({kernels_url()}) · "
+        f"[📐 1,020 Theory Q&As]({theory_url()}) · "
         f"[🎯 1:1 mock interview]({SITE}/contact?{UTM})",
         "",
         "Each card below has **5 real interviewer follow-ups**. The questions are "

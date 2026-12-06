@@ -17,7 +17,7 @@ interviewFollowups:
 ---
 
 <!-- talentme:top:start -->
-> 📖 **在 TalentMe 上以交互式导图、原子知识卡和 1,898 张闪卡阅读本指南** → [打开交互版](https://talentme.airsota.com/resources/p/DS/ds-ab-testing-case-studies?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=ds-ab-testing-case-studies)
+> 📖 **在 TalentMe 打开本指南交互导图、公式对照与 AI 备考工作台** → [阅读交互版](https://talentme.airsota.com/resources/p/DS/ds-ab-testing-case-studies?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=ds-ab-testing-case-studies) · [打开 AI 工作台](https://talentme.airsota.com/dashboard?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=ds-ab-testing-case-studies-workbench)
 <!-- talentme:top:end -->
 
 # 🌐 DS A/B 测试 Case Studies：CUPED 方差降低、SRM 检查与商业归因
@@ -187,5 +187,5 @@ graph TD
 <!-- talentme:bottom:start -->
 ---
 
-🎯 **准备好检验自己了吗？** 用 [1,898 张免费闪卡](https://talentme.airsota.com/tools/flashcards?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=ds-ab-testing-case-studies-flashcards) 练习本题，或预约一场 [1v1 模拟面试](https://talentme.airsota.com/contact?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=ds-ab-testing-case-studies-coaching)。
+🎯 **继续靶向实战**：刷 [105 道 PyTorch/NumPy 手撕算子](https://talentme.airsota.com/tools/science-coding?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=ds-ab-testing-case-studies-kernels) · 查 [1,020 道深挖推导题](https://talentme.airsota.com/tools/science-depth?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=ds-ab-testing-case-studies-theory) · 约 [1v1 模拟面试](https://talentme.airsota.com/contact?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=ds-ab-testing-case-studies-coaching)。
 <!-- talentme:bottom:end -->

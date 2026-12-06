@@ -17,7 +17,7 @@ interviewFollowups:
 ---
 
 <!-- talentme:top:start -->
-> 📖 **Read this guide with interactive mindmaps, atomic cards, and 1,898 flashcards on TalentMe** → [Open the interactive version](https://talentme.airsota.com/resources/p/DL/activation-functions-and-gradients?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=activation-functions-and-gradients)
+> 📖 **Read this guide with interactive mindmaps, atomic cards & AI Prep Workbench** → [Open Interactive Guide](https://talentme.airsota.com/resources/p/DL/activation-functions-and-gradients?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=activation-functions-and-gradients) · [Launch Workbench](https://talentme.airsota.com/dashboard?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=activation-functions-and-gradients-workbench)
 <!-- talentme:top:end -->
 
 # Deep Learning Foundations: Activations Evolution (GELU/SwiGLU), Loss Function Taxonomy (CE/KL/Huber/InfoNCE/ArcFace) & Autograd Backprop Guide
@@ -112,5 +112,5 @@ class PureNumpyAutogradMLP:
 <!-- talentme:bottom:start -->
 ---
 
-🎯 **Ready to test yourself?** Practice this topic with [1,898 free flashcards](https://talentme.airsota.com/tools/flashcards?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=activation-functions-and-gradients-flashcards) or book a [1:1 mock interview](https://talentme.airsota.com/contact?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=activation-functions-and-gradients-coaching).
+🎯 **Practice & verify recall:** Run [105 PyTorch/NumPy Kernels](https://talentme.airsota.com/tools/science-coding?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=activation-functions-and-gradients-kernels) · drill [1,020 Theory Derivations](https://talentme.airsota.com/tools/science-depth?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=activation-functions-and-gradients-theory) · book a [1:1 Mock Interview](https://talentme.airsota.com/contact?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=activation-functions-and-gradients-coaching).
 <!-- talentme:bottom:end -->

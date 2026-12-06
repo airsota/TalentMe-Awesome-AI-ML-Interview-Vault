@@ -17,7 +17,7 @@ interviewFollowups:
 ---
 
 <!-- talentme:top:start -->
-> 📖 **Read this guide with interactive mindmaps, atomic cards, and 1,898 flashcards on TalentMe** → [Open the interactive version](https://talentme.airsota.com/resources/p/System_Design/multimodal-generative-system-design?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=multimodal-generative-system-design)
+> 📖 **Read this guide with interactive mindmaps, atomic cards & AI Prep Workbench** → [Open Interactive Guide](https://talentme.airsota.com/resources/p/System_Design/multimodal-generative-system-design?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=multimodal-generative-system-design) · [Launch Workbench](https://talentme.airsota.com/dashboard?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=multimodal-generative-system-design-workbench)
 <!-- talentme:top:end -->
 
 # 🌐 Multimodal Generative System Design: Image/Video Generation & GPU Scaling
@@ -323,5 +323,5 @@ Run it: `python3 ddim_sampler.py` → samples split cleanly across the two Gauss
 <!-- talentme:bottom:start -->
 ---
 
-🎯 **Ready to test yourself?** Practice this topic with [1,898 free flashcards](https://talentme.airsota.com/tools/flashcards?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=multimodal-generative-system-design-flashcards) or book a [1:1 mock interview](https://talentme.airsota.com/contact?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=multimodal-generative-system-design-coaching).
+🎯 **Practice & verify recall:** Run [105 PyTorch/NumPy Kernels](https://talentme.airsota.com/tools/science-coding?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=multimodal-generative-system-design-kernels) · drill [1,020 Theory Derivations](https://talentme.airsota.com/tools/science-depth?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=multimodal-generative-system-design-theory) · book a [1:1 Mock Interview](https://talentme.airsota.com/contact?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=multimodal-generative-system-design-coaching).
 <!-- talentme:bottom:end -->

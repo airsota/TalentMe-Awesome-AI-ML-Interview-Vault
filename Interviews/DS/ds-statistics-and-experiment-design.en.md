@@ -17,7 +17,7 @@ interviewFollowups:
 ---
 
 <!-- talentme:top:start -->
-> 📖 **Read this guide with interactive mindmaps, atomic cards, and 1,898 flashcards on TalentMe** → [Open the interactive version](https://talentme.airsota.com/resources/p/DS/ds-statistics-and-experiment-design?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=ds-statistics-and-experiment-design)
+> 📖 **Read this guide with interactive mindmaps, atomic cards & AI Prep Workbench** → [Open Interactive Guide](https://talentme.airsota.com/resources/p/DS/ds-statistics-and-experiment-design?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=ds-statistics-and-experiment-design) · [Launch Workbench](https://talentme.airsota.com/dashboard?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=ds-statistics-and-experiment-design-workbench)
 <!-- talentme:top:end -->
 
 # DS Statistics & Experiment Design: Hypothesis Testing, Sample Size, Multiple Comparisons, SRM & CUPED
@@ -351,5 +351,5 @@ if __name__ == "__main__":
 <!-- talentme:bottom:start -->
 ---
 
-🎯 **Ready to test yourself?** Practice this topic with [1,898 free flashcards](https://talentme.airsota.com/tools/flashcards?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=ds-statistics-and-experiment-design-flashcards) or book a [1:1 mock interview](https://talentme.airsota.com/contact?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=ds-statistics-and-experiment-design-coaching).
+🎯 **Practice & verify recall:** Run [105 PyTorch/NumPy Kernels](https://talentme.airsota.com/tools/science-coding?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=ds-statistics-and-experiment-design-kernels) · drill [1,020 Theory Derivations](https://talentme.airsota.com/tools/science-depth?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=ds-statistics-and-experiment-design-theory) · book a [1:1 Mock Interview](https://talentme.airsota.com/contact?utm_source=github&utm_medium=article&utm_campaign=tech-vault&utm_content=ds-statistics-and-experiment-design-coaching).
 <!-- talentme:bottom:end -->
